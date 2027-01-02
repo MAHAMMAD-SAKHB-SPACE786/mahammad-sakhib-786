@@ -100,6 +100,6 @@ I am open to internships, learning collaborations and hackathons.
 
 <div align="center">
 
-© 2026 S Mahammad Sakhib. All rights reserved.
+© 2027 S Mahammad Sakhib. All rights reserved.
 
 </div>
